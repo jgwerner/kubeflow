@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build && npm run copyCSS && npm run copyAssets",
+    "start": "node init && ng serve",
+    "build": "node init && ng build && npm run copyCSS && npm run copyAssets",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
